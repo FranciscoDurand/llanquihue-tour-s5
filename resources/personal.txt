@@ -1,5 +1,0 @@
-Carlos Soto;15.432.111-9;Av. Vicente Perez Rosales 450;Llanquihue;Guia
-Marcela Diaz;16.888.222-3;Ruta 225 Km 12;Puerto Varas;Operador
-Jorge Munoz;12.345.678-K;Calle Techado 890;Frutillar;Proveedor
-Andrea Silva;18.999.444-1;Baquedano 120;Llanquihue;Guia
-Luis Vargas;14.555.666-7;Los Carrera 310;Osorno;Proveedor
